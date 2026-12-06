@@ -25,7 +25,23 @@ Access Review tab
 
 <img width="1857" height="477" alt="image" src="https://github.com/user-attachments/assets/3593f6c0-84c0-4a60-a146-0d10efb6572f" />
 
+## 3. Review Methodology
 
+I started by looking at the employee directory to understand each employee's department and job title. From there, I used the RBAC matrix to determine which applications each person should have access to based on their role.
+
+I then compared that information with the access employees currently had. When something didn't match, I documented the issue, explained why the access was a concern, and recommended what should be done to correct it.
+
+I also considered situations where an employee changed departments or left the organization, since those changes can affect what access they should still have.
+
+The findings were marked as pending because the recommended changes were documented but had not actually been made or verified.
+
+## 4. Remediation and Verification
+
+After reviewing the access, I documented the issues I found and what I recommended to correct them. This included removing access employees no longer needed, addressing permissions that were higher than necessary, and disabling an account that still belonged to a former employee.
+
+Identifying the issue is only part of the process. Once the recommended changes are approved and made, someone would need to go back and check that the access was actually updated.
+
+Since this was a simulated project, I did not make any changes to actual accounts. The findings remain pending until the recommended actions are completed and verified.
 
 
 
