@@ -23,7 +23,8 @@ RBAC Matrix tab
 
 Access Review tab
 
-<img width="1857" height="477" alt="image" src="https://github.com/user-attachments/assets/3593f6c0-84c0-4a60-a146-0d10efb6572f" />
+<img width="1641" height="442" alt="image" src="https://github.com/user-attachments/assets/bae81d11-a818-4977-8699-988009ebd605" />
+
 
 ## 3. Review Methodology
 
@@ -41,8 +42,31 @@ After reviewing the access, I documented the issues I found and what I recommend
 
 Identifying the issue is only part of the process. Once the recommended changes are approved and made, someone would need to go back and check that the access was actually updated.
 
-Since this was a simulated project, I did not make any changes to actual accounts. The findings remain pending until the recommended actions are completed and verified.
+<img width="1543" height="387" alt="image" src="https://github.com/user-attachments/assets/6a876683-c152-4e90-975a-94ab3b976338" />
 
 
+## 5. Privileged Identity Management (PIM) 
+
+In the event of conditional privileges, I went to ID Governance, Privileged Identity Management
+
+<img width="1467" height="730" alt="image" src="https://github.com/user-attachments/assets/2057edf6-5d76-4e3f-9ecb-c793d945f8e9" />
+
+After that I selected Authentication Administrator as the function I want to restrict unlimited access to 
+
+<img width="1471" height="601" alt="image" src="https://github.com/user-attachments/assets/8939d7df-e8de-4998-937d-c7d3741044da" />
+
+Following that I selected Add Assignments and it took me to this page. However, due to permissions I am unable to add conditional privileges to Christopher in this simulation. 
+
+
+
+<img width="1482" height="732" alt="image" src="https://github.com/user-attachments/assets/3df0ea8b-1119-4f51-8a21-99677f6748bc" />
+
+## What I Learned
+
+Through this project, I learned how organizations manage employee access based on job responsibilities using Role-Based Access Control (RBAC). I created an employee directory, developed an access matrix, and reviewed application permissions to identify unauthorized access, excessive privileges, and outdated permissions. I also explored Microsoft Entra ID and Privileged Identity Management (PIM) to better understand how administrative roles are assigned and how privileged access can be restricted.
+
+## Key Takeaway
+
+My biggest takeaway is that access management requires ongoing attention. Employees' access needs can change when they move between departments, take on new responsibilities, or leave an organization. It's important to regularly review permissions, follow the principle of least privilege, and make sure recommended changes are actually completed and verified. Documenting an issue is only the beginning; making sure it's resolved is just as important.
 
 
